@@ -1,0 +1,64 @@
+.elementor-10461 .elementor-element.elementor-element-1b23b1c{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:140px;--padding-bottom:070px;--padding-left:140px;--padding-right:140px;}.elementor-widget-heading .elementor-heading-title{font-family:var( --e-global-typography-primary-font-family ), Sans-serif;font-size:var( --e-global-typography-primary-font-size );font-weight:var( --e-global-typography-primary-font-weight );line-height:var( --e-global-typography-primary-line-height );letter-spacing:var( --e-global-typography-primary-letter-spacing );color:var( --e-global-color-primary );}.elementor-10461 .elementor-element.elementor-element-2325c36{--spacer-size:40px;}.elementor-widget-text-editor{font-family:var( --e-global-typography-text-font-family ), Sans-serif;font-size:var( --e-global-typography-text-font-size );font-weight:var( --e-global-typography-text-font-weight );line-height:var( --e-global-typography-text-line-height );color:var( --e-global-color-text );}.elementor-widget-text-editor.elementor-drop-cap-view-stacked .elementor-drop-cap{background-color:var( --e-global-color-primary );}.elementor-widget-text-editor.elementor-drop-cap-view-framed .elementor-drop-cap, .elementor-widget-text-editor.elementor-drop-cap-view-default .elementor-drop-cap{color:var( --e-global-color-primary );border-color:var( --e-global-color-primary );}.elementor-10461 .elementor-element.elementor-element-a832ea5{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;border-style:solid;--border-style:solid;border-width:1px 0px 0px 0px;--border-top-width:1px;--border-right-width:0px;--border-bottom-width:0px;--border-left-width:0px;border-color:var( --e-global-color-accent );--border-color:var( --e-global-color-accent );--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:70px;--padding-top:70px;--padding-bottom:140px;--padding-left:140px;--padding-right:140px;}.elementor-10461 .elementor-element.elementor-element-d0e7b20 .elementor-heading-title{font-family:var( --e-global-typography-secondary-font-family ), Sans-serif;font-size:var( --e-global-typography-secondary-font-size );font-weight:var( --e-global-typography-secondary-font-weight );text-transform:var( --e-global-typography-secondary-text-transform );line-height:var( --e-global-typography-secondary-line-height );letter-spacing:var( --e-global-typography-secondary-letter-spacing );color:var( --e-global-color-secondary );}.elementor-10461 .elementor-element.elementor-element-8c9a16c{font-family:"Brown", Sans-serif;font-size:16px;font-weight:300;line-height:1.25em;}@media(max-width:1024px){.elementor-10461 .elementor-element.elementor-element-1b23b1c{--padding-top:70px;--padding-bottom:70px;--padding-left:70px;--padding-right:0140px;}.elementor-widget-heading .elementor-heading-title{font-size:var( --e-global-typography-primary-font-size );line-height:var( --e-global-typography-primary-line-height );letter-spacing:var( --e-global-typography-primary-letter-spacing );}.elementor-widget-text-editor{font-size:var( --e-global-typography-text-font-size );line-height:var( --e-global-typography-text-line-height );}.elementor-10461 .elementor-element.elementor-element-a832ea5{--padding-top:70px;--padding-bottom:70px;--padding-left:70px;--padding-right:140px;}.elementor-10461 .elementor-element.elementor-element-d0e7b20 .elementor-heading-title{font-size:var( --e-global-typography-secondary-font-size );line-height:var( --e-global-typography-secondary-line-height );letter-spacing:var( --e-global-typography-secondary-letter-spacing );}}@media(max-width:767px){.elementor-10461 .elementor-element.elementor-element-1b23b1c{--padding-top:0100px;--padding-bottom:30px;--padding-left:30px;--padding-right:30px;}.elementor-widget-heading .elementor-heading-title{font-size:var( --e-global-typography-primary-font-size );line-height:var( --e-global-typography-primary-line-height );letter-spacing:var( --e-global-typography-primary-letter-spacing );}.elementor-widget-text-editor{font-size:var( --e-global-typography-text-font-size );line-height:var( --e-global-typography-text-line-height );}.elementor-10461 .elementor-element.elementor-element-a832ea5{--padding-top:30px;--padding-bottom:30px;--padding-left:30px;--padding-right:30px;}.elementor-10461 .elementor-element.elementor-element-d0e7b20 .elementor-heading-title{font-size:var( --e-global-typography-secondary-font-size );line-height:var( --e-global-typography-secondary-line-height );letter-spacing:var( --e-global-typography-secondary-letter-spacing );}}/* Start custom CSS for text-editor, class: .elementor-element-56ae472 */.elementor-kit-7 h3 {
+    color: #004EFA;
+    font-family: "Futura PT Condensed", Sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    text-transform: uppercase;
+    line-height: 1em;
+    letter-spacing: 0.04px;
+    padding-top: 20px;
+}
+
+.cmg-gh-filters button {
+    width: auto;
+    height: 10px;
+    left: calc(80% - 24px);
+    top: 5px;
+    padding: 10px;
+}/* End custom CSS */
+/* Start custom CSS for text-editor, class: .elementor-element-8c9a16c */.elementor-kit-7 h3 {
+    color: #004EFA;
+    font-family: "Futura PT Condensed", Sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    text-transform: uppercase;
+    line-height: 1em;
+    letter-spacing: 0.04px;
+    padding-top: 20px;
+}
+
+.cmg-gh-filters button {
+    width: auto;
+    height: 10px;
+    left: calc(80% - 24px);
+    top: 5px;
+    padding: 10px;
+}/* End custom CSS */
+/* Start Custom Fonts CSS */@font-face {
+	font-family: 'Brown';
+	font-style: normal;
+	font-weight: 200;
+	font-display: auto;
+	src: url('../../2023/01/Brown-Light.woff2') format('woff2'),
+		url('../../2023/01/Brown-Light.woff') format('woff'),
+		url('../../2023/01/Brown-Light.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Brown';
+	font-style: normal;
+	font-weight: bold;
+	font-display: auto;
+	src: url('../../2023/01/Brown-Bold.woff2') format('woff2'),
+		url('../../2023/01/Brown-Bold.woff') format('woff'),
+		url('../../2023/01/Brown-Bold.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Brown';
+	font-style: normal;
+	font-weight: 400;
+	font-display: auto;
+	src: url('../../2023/01/Brown-Regular.woff2') format('woff2'),
+		url('../../2023/01/Brown-Regular.woff') format('woff'),
+		url('../../2023/01/Brown-Regular.ttf') format('truetype');
+}
+/* End Custom Fonts CSS */

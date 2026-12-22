@@ -1,0 +1,215 @@
+.cmg-gh {
+    position: relative;
+}
+
+.cmg-gh-filters>form>div {
+    width:48%;
+}
+
+.cmg-gh-extra-filters>form>div {
+    float: left;
+}
+
+.cmg-gh-filter-department {
+    display: none;
+}
+
+.cmg-gh-department-filter .cmg-gh-filter-department {
+    display: block;
+}
+
+.cmg-gh-filters select {
+    width: 80%;
+}
+
+.cmg-gh-filters input {
+    width: 80%;
+    height: 28px;
+    padding-left: 8px;
+    padding-right: 30px;
+    font-size: 14px;
+    min-height: unset;
+}
+
+.cmg-gh-filters .cmg-gh-has-keyword {
+    padding-left: 26px;
+}
+
+.cmg-gh-filters button {
+    width: 18px;
+    height: 18px;
+    position: absolute;
+    border: none;
+    left: calc(80% - 24px);
+    padding: 3px;
+    top: 5px;
+    background-color: transparent !important;
+    background-image: url(glass.png) !important;
+    background-size: cover !important;
+    cursor: pointer;
+}
+
+.cmg-gh-clear-search {
+    position: absolute;
+    left: 5px;
+    top: 5px;
+    height: 18px;
+    width: 18px;
+    background-image: url(x.png);
+    background-size: cover;
+}
+
+.cmg-gh .select2 {
+    cursor: pointer;
+}
+
+.cmg-gh-jobs {
+    position: relative;
+}
+
+.cmg-gh-jobs::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 70px;
+    background-image: linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,1));
+}
+
+.cmg-gh-departments, .cmg-gh-jobs {
+    width: 48%;
+    float:left;
+}
+
+.cmg-gh-department-filter .cmg-gh-departments {
+    display: none;
+}
+
+.cmg-gh-department-filter .cmg-gh-jobs {
+    width: 100%;
+    float: none;
+}
+
+.cmg-gh-wrapper {
+    margin-top: 24px;
+    padding-top: 12px;
+}
+
+.cmg-gh-wrapper ul {
+    list-style: none !important;
+    margin: 0 !important;
+}
+
+.cmg-gh-wrapper ul li {
+    width: 85%;
+    position: relative;
+    border-top: 1px solid #cccccc;
+}
+
+.cmg-gh-wrapper ul li a {
+    font-size: 1.2rem;
+    color: #333333;
+    display: block;
+    padding: 13px 0;
+}
+
+.cmg-gh-wrapper ul li a:hover {
+    text-decoration: none;
+    color: #666666;
+}
+
+.cmg-gh-active {
+    font-weight: bold;
+}
+
+.cmg-gh-jobs ul {
+    overflow: scroll;
+    max-height: 500px;
+}
+
+.cmg-gh-department-filter .cmg-gh-jobs ul {
+    max-height: 1000px;
+}
+
+.cmg-gh-job-last {
+    margin-bottom: 70px !important;
+}
+
+.cmg-gh-job {
+    font-weight: bold;
+    padding-right: 20px;
+}
+
+.cmg-gh-job span {
+    display:block;
+    font-size: 1rem;
+    font-weight: normal;
+}
+
+.cmg-gh-job a:after {
+    content: " ";
+    position: absolute;
+    display: block;
+    right: 4px;
+    top: 0;
+    width: 14px;
+    height: 100%;
+    background: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTMiIGhlaWdodD0iMjIiIHZpZXdCb3g9IjAgMCAxMyAyMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0yLjIxOTQ5IDAuMzU4NDQ4QzEuNzExNTggLTAuMTE5MTAyIDAuODg4NDcyIC0wLjExOTU4NyAwLjM4MTAxIDAuMzU4NTk4Qy0wLjEyNjk3NSAwLjgzNjM3OCAtMC4xMjY5MjIgMS42MDkxNiAwLjM4MTE2OSAyLjA4Njg4TDAuMzgyMTk1IDIuMDg3ODRMOS42Njg0MiAxMC43NDc5VjExLjEwMDZMMC4zODA1NjYgMTkuOTE0M0MtMC4xMjY2OTEgMjAuMzkxOSAtMC4xMjcwNTggMjEuMTY1MiAwLjM4MTE2OSAyMS42NDIyQzAuNjM0NTQ1IDIxLjg4MDQgMC45Njc4NzIgMjIuMDAwMyAxLjMwMDMzIDIyLjAwMDNDMS42MzMzMyAyMi4wMDAzIDEuOTY1ODEgMjEuODc5NSAyLjIxOTQ5IDIxLjY0MjJMMTIuNjE4OCAxMS44NjQ1QzEzLjEyNyAxMS4zODY4IDEzLjEyNyAxMC42MTM5IDEyLjYxODggMTAuMTM2MUwyLjIxOTQ5IDAuMzU4NDQ4WiIgZmlsbD0iIzc2NzY3NiIvPgo8L3N2Zz4K) no-repeat center;
+}
+
+.cmg-gh-no-jobs {
+    display: none;
+    padding: 13px 0;
+}
+
+.cmg-gh-job-title {
+    margin-bottom: 8px;
+    display: inline-block;
+}
+
+.cmg-gh-all-jobs {
+    float: right;
+}
+
+.cmg-gh #grnhse_app iframe {
+    margin: 0 !important;
+}
+
+@media only screen and (max-width: 768px) {
+    .cmg-gh-filters>form>div {
+        width:100%;
+        float: none;
+    }
+
+    .cmg-gh-filters select, .cmg-gh-filters input {
+        width: 100%;
+    }
+
+    .cmg-gh-filters button {
+        left: calc(100% - 24px);
+    }
+
+    .cmg-gh-departments {
+        display: none;
+    }
+
+    .cmg-gh-jobs {
+        width: 100%;
+    }
+
+    .cmg-gh-wrapper ul li {
+        width: 100%;
+    }
+
+    .cmg-gh-filter-department {
+        display: block;
+    }
+
+    .cmg-gh-jobs ul {
+        max-height: unset;
+    }
+
+    .cmg-gh-all-jobs {
+        float: none;
+    }
+}
